@@ -1,4 +1,3 @@
-```
 %% EXPERIMENT 1: ECG NOISE REMOVAL AND QRS DETECTION
 % Complete program: Generate input, save, load, filter,
 % detect QRS complexes, calculate heart rate, and plot results.
@@ -222,4 +221,4 @@ end
 fprintf('Input file saved as: %s\n', filename);
 fprintf('====================================\n');
 fprintf('Experiment completed successfully.\n');
-```
+
