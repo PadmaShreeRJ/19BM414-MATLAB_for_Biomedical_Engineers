@@ -1,4 +1,4 @@
-## Experiment 5: DISEASE CLASSIFICATION
+# Experiment 5: DISEASE CLASSIFICATION
 
 ## AIM :
 To classify biomedical observations into disease classes using supervised machine learning.
