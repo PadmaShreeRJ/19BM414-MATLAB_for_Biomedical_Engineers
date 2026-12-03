@@ -1,4 +1,4 @@
-## EXPERIMENT 4: DICOM Image Analysis
+# EXPERIMENT 4: DICOM Image Analysis
 ## AIM
 To read, visualize and quantitatively analyse a DICOM medical image using MATLAB.
 ## INPUT
