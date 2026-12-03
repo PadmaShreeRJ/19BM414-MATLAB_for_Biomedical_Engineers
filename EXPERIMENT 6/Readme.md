@@ -1,3 +1,4 @@
+# EXPERIMENT 6 
 ## AIM 
 To simulate simplified cardiac activation and pressure dynamics in MATLAB.
 
