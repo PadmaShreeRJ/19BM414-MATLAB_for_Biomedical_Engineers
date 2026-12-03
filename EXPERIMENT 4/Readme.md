@@ -1,8 +1,6 @@
 # EXPERIMENT 4: DICOM Image Analysis
 ## AIM
 To read, visualize and quantitatively analyse a DICOM medical image using MATLAB.
-## INPUT
-A de-identified DICOM file such as sample_ct.dcm. Patient identifiers must not be copied into the report.
 ## INPUT FILE / PARAMETERS
 File name / model:  
 Variable(s): 
